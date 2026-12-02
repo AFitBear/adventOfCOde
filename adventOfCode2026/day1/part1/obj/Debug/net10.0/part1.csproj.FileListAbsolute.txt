@@ -1,0 +1,15 @@
+/home/afitbear/Private/randomCoding/adventOfCode2026/day1/part1/bin/Debug/net10.0/part1
+/home/afitbear/Private/randomCoding/adventOfCode2026/day1/part1/bin/Debug/net10.0/part1.deps.json
+/home/afitbear/Private/randomCoding/adventOfCode2026/day1/part1/bin/Debug/net10.0/part1.runtimeconfig.json
+/home/afitbear/Private/randomCoding/adventOfCode2026/day1/part1/bin/Debug/net10.0/part1.dll
+/home/afitbear/Private/randomCoding/adventOfCode2026/day1/part1/bin/Debug/net10.0/part1.pdb
+/home/afitbear/Private/randomCoding/adventOfCode2026/day1/part1/obj/Debug/net10.0/part1.GeneratedMSBuildEditorConfig.editorconfig
+/home/afitbear/Private/randomCoding/adventOfCode2026/day1/part1/obj/Debug/net10.0/part1.AssemblyInfoInputs.cache
+/home/afitbear/Private/randomCoding/adventOfCode2026/day1/part1/obj/Debug/net10.0/part1.AssemblyInfo.cs
+/home/afitbear/Private/randomCoding/adventOfCode2026/day1/part1/obj/Debug/net10.0/part1.csproj.CoreCompileInputs.cache
+/home/afitbear/Private/randomCoding/adventOfCode2026/day1/part1/obj/Debug/net10.0/part1.sourcelink.json
+/home/afitbear/Private/randomCoding/adventOfCode2026/day1/part1/obj/Debug/net10.0/part1.dll
+/home/afitbear/Private/randomCoding/adventOfCode2026/day1/part1/obj/Debug/net10.0/refint/part1.dll
+/home/afitbear/Private/randomCoding/adventOfCode2026/day1/part1/obj/Debug/net10.0/part1.pdb
+/home/afitbear/Private/randomCoding/adventOfCode2026/day1/part1/obj/Debug/net10.0/part1.genruntimeconfig.cache
+/home/afitbear/Private/randomCoding/adventOfCode2026/day1/part1/obj/Debug/net10.0/ref/part1.dll
